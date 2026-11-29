@@ -13,9 +13,9 @@ title                    : "白庆春（Qingchun Bai）｜上海开放大学"
 title_separator          : "|"
 name                     : "白庆春 / Qingchun Bai"
 description              :  "白庆春（Qingchun Bai），上海开放大学副研究员，研究方向为自然语言处理与大语言模型，关注教育智能体、多轮对话与个性化辅导。"
-url                      : https://adableau.github.io
+url                      : https://qingchunbai.github.io
 baseurl                  : "" 
-repository               : "adableau/adableau.github.io"
+repository               : "qingchunbai/qingchunbai.github.io"
 
 # Author Profile (Left Sidebar)
 author:
@@ -26,7 +26,7 @@ author:
   bio: "自然语言处理与大语言模型<br>Natural Language Processing and Large Language Models"
   location: "中国上海 | Shanghai, China"
   employer: "上海开放大学 | Shanghai Open University"
-  uri:  "https://adableau.github.io/"  
+  uri:  "https://qingchunbai.github.io/"  
   email: "baiqc@sou.edu.cn"  
 
   # Academic Profiles
