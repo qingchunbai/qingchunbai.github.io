@@ -46,7 +46,7 @@
 ### 中文期刊论文
 
 1. <span id="paper-learning-genesis"></span>贾炜, **白庆春**&#42;, 于天贞, 张乐乐. [学习创生：人工智能赋能创新思维发展](https://openedu.sou.edu.cn/frontsite/series_details.aspx?id=2840)[J]. *开放教育研究*, 2026, 32(6): 54–61. （CSSCI） [PDF 全文]({{ '/files/learning-genesis-ai-creative-thinking-2026.pdf' | relative_url }})
-2. <span id="paper-learning-cognition-reconstruction"></span>贾炜, **白庆春**&#42;. 数字时代的学习认知重构：内涵、机制与实践进路[J]. *上海课程教学研究*, 2026(9-3): 1–10. [PDF 全文]({{ '/files/learning-cognition-reconstruction-2026.pdf' | relative_url }})
+2. <span id="paper-learning-cognition-reconstruction"></span>贾炜, **白庆春**. 数字时代的学习认知重构：内涵、机制与实践进路[J]. *上海课程教学研究*, 2026(9-3): 1–10. [PDF 全文]({{ '/files/learning-cognition-reconstruction-2026.pdf' | relative_url }})
 3. <span id="paper-ai-curriculum-reconstruction"></span>李学书, **白庆春**. [人工智能时代课程重构的可能图景与行动逻辑](https://d.wanfangdata.com.cn/periodical/kcjcjf202604004)[J]. *课程·教材·教法*, 2026, 46(4): 21–29. (CSSCI) [PDF 全文]({{ '/files/ai-curriculum-reconstruction-2026.pdf' | relative_url }})
 4. 于天贞, **白庆春**&#42;. [生成式AI语境下教师数智教学领导力的重塑机制研究](https://d.wanfangdata.com.cn/periodical/jxjyky202603009)[J]. *教育学术月刊*, 2026(3): 85–93. (CSSCI扩展)
 5. 张龙飞, 宋扬, **白庆春**. [面向动态知识库的多教师知识问答模型](https://doi.org/10.3969/j.issn.1000-386x.2026.02.027)[J]. *计算机应用与软件*, 2026, 43(2): 204–213.
